@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Mi Anime Favorito</string>
+    <string name="btnBuscar">buscar</string>
+    <string name="hintPelicula">Introduce el titulo del anime</string>
+    <string name="btnFavoritos">Añadir a favoritos</string>
+    <string name="btnVerList">Ver lista favoritos</string>
+    <string name="dialog_title">Borrar favoritos</string>
+    <string name="dialog_message">¿Deseas borrar la lista de favoritos?</string>
+    <string name="titleSearch">Búsqueda de anime</string>
+    <string name="ErrMsgEmpty">El campo no puede estar vacío</string>
+    <string name="titleResult">Resultados de anime</string>
+    <string name="ErrMsgConection">Error en la conexion</string>
+    <string name="ErrMsg500">No hay resultados</string>
+    <string name="ErrMsgParse">Error de formato</string>
+    <string name="ErrMsgTimeout">Error de tiempo de espera</string>
+    <string name="titleDetail">Detalle de anime</string>
+    <string name="tvAiring">En emisión</string>
+    <string name="tvNotAiring">Emitido</string>
+    <string name="tvMedia">Categoria:</string>
+    <string name="tvEpisodes">Episodios:</string>
+    <string name="tvScore">Puntuacion:</string>
+    <string name="title_activity_main2">Resultados de anime</string>
+    <string name="titleFav">Mi lista de favoritos</string>
+    <string name="dialogYes">Sí</string>
+    <string name="dialogNo">No</string>
+    <string name="dialogDeleted">Lista borrada con éxito</string>
+    <string name="btnFav">Añadir a favoritos</string>
+    <string name="btnDeleteList">Borrar lista</string>
+    <string name="btnShareList">Compartir lista</string>
+</resources>

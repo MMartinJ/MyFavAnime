@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Fav Anime</string>
+    <string name="btnBuscar">search</string>
+    <string name="hintPelicula">Insert the title of the anime</string>
+    <string name="title_activity_main2">Search Results</string>
+    <string name="btnFavoritos">Add to favourites</string>
+    <string name="btnVerList">See favourite list</string>
+    <string name="dialog_title">Delete favourites</string>
+    <string name="dialog_message">Do you want to delete you favourites?</string>
+    <string name="titleSearch">Anime Search</string>
+    <string name="ErrMsgEmpty">The search can\'t be empty</string>
+    <string name="titleResult">Search results</string>
+    <string name="ErrMsgConection">Connection error</string>
+    <string name="ErrMsg500">We couldnt find any anime</string>
+    <string name="ErrMsgParse">Parse error</string>
+    <string name="ErrMsgTimeout">Timeout error</string>
+    <string name="titleDetail">Anime Details</string>
+    <string name="tvAiring">Airing</string>
+    <string name="tvNotAiring">Finished Airing</string>
+    <string name="tvMedia">"Media: "</string>
+    <string name="tvEpisodes">"Episodes: "</string>
+    <string name="tvScore">"Score: "</string>
+    <string name="titleFav">My Favourites list</string>
+    <string name="dialogYes">Yes</string>
+    <string name="dialogNo">No</string>
+    <string name="dialogDeleted">List deleted succesfully</string>
+    <string name="btnFav">Add to fav list</string>
+    <string name="btnDeleteList">Delete list</string>
+    <string name="btnShareList">Share list</string>
+</resources>
